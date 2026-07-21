@@ -8,7 +8,7 @@
 
 ---
 
-## 三个 Skill
+## 四个 Skill
 
 | Skill | 用途 |
 |---|---|
@@ -20,7 +20,7 @@
 ## 快速开始
 
 1. **拿 Key**：付费用户在 <https://brandgeo.xyz/developers> 自助创建（完整 key 只显示一次，`bg_sk_…`）。
-2. **装 Skill**：把三个文件夹放进你的 skills 目录（Claude Code：`~/.claude/skills/`）。
+2. **装 Skill**：把这些文件夹放进你的 skills 目录（Claude Code：`~/.claude/skills/`）。
 3. **调用**：
    ```bash
    export BG_API_KEY=bg_sk_你的KEY
@@ -58,7 +58,7 @@ Issues / PR welcome。字段以 `GET /v1/capabilities` 与实际返回为准。
 
 **BrandGEO** is an APAC-focused GEO (Generative Engine Optimization) + SEO + PR platform for **AI-search visibility**. This repo open-sources a set of **Agent Skills** that wrap the BrandGEO public API so your AI agent (Claude Code or any agent) can, with a single API key, analyze any brand's visibility in AI answers (ChatGPT / Perplexity / Gemini / Naver CLOVA), competitor share of voice, citation sources, SEO keywords, and Naver-ecosystem sentiment — and write reports from it.
 
-**Three skills**: [`brandgeo-api`](./brandgeo-api/SKILL.md) (how to call the data), [`brandgeo-data-dictionary`](./brandgeo-data-dictionary/SKILL.md) (endpoint + field reference), [`brandgeo-report-writer`](./brandgeo-report-writer/SKILL.md) (how to write a report).
+**Four skills**: `brandgeo-api` (call the data), `brandgeo-data-dictionary` (field reference), `brandgeo-report-writer` (write a report), `brandgeo-deck-writer` (build a pptx deck).
 
 **Quick start**: get a key at <https://brandgeo.xyz/developers>, drop the folders into `~/.claude/skills/`, and call `https://brandgeo.xyz/v1/*` with `Authorization: Bearer bg_sk_…`. Live capability doc (no auth): `GET https://brandgeo.xyz/v1/capabilities`.
 
