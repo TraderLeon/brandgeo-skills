@@ -15,6 +15,7 @@
 | [`brandgeo-api`](./brandgeo-api/SKILL.md) | **怎么调数据**：GEO/SEO/PR 报告、Naver 生态、关键词、品牌资产、内容管理（打分/改写/选题）、GEO 文章写作、渠道推荐、任务轮询——每个工具的用途、参数、真实响应字段、可直接跑的 curl。 |
 | [`brandgeo-data-dictionary`](./brandgeo-data-dictionary/SKILL.md) | **字段字典速查**：全部 `/v1/*` 端点 + 每个端点返回哪些字段及含义。写调用代码前查结构用。 |
 | [`brandgeo-report-writer`](./brandgeo-report-writer/SKILL.md) | **怎么写报告**：用 API 把一个品牌的 GEO+SEO+PR 数据拉齐、按标准结构写成「AI 搜索可见度诊断报告」的单一事实源，含工作示例。 |
+| [`brandgeo-deck-writer`](./brandgeo-deck-writer/SKILL.md) | **怎么做 PPT**：拉齐数据 → 生成专业 CMO 诊断 deck（pptxgenjs，浅色风，指定目标语言并翻译）。取数走 API，pptx 生成用 agent 能力。 |
 
 ## 快速开始
 
